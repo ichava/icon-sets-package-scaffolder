@@ -1,9 +1,10 @@
 # ichava/icon-sets-package-scaffolder
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-package-scaffolder)](https://packagist.org/packages/ichava/icon-sets-package-scaffolder)
 [![Tests](https://github.com/ichava/icon-sets-package-scaffolder/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-package-scaffolder/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-package-scaffolder/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-package-scaffolder/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-package-scaffolder` is not on Packagist, and installs come from the GitHub tags.
 
 > Scaffolds a complete Ichava icon package from one command: a token-substituted
 > stub tree, the icon directory layout, and the CI the ecosystem's conventions expect.
